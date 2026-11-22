@@ -1,0 +1,12 @@
+{
+  "name": "nature-skills",
+  "description": "Nature Skills - 24 reusable research skills for AI scholars.",
+  "owner": { "name": "Yupeng Yang" },
+  "plugins": [
+    {
+      "name": "nature-skills",
+      "source": "./",
+      "description": "Reusable research, literature, writing, review, data, citation, and figure workflows for AI scholars."
+    }
+  ]
+}
